@@ -1,0 +1,14 @@
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+.settings/
+.project
+.cproject
+*.launch
+Thumbs.db
+Desktop.ini
