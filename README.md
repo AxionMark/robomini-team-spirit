@@ -9,7 +9,7 @@
 | 机械 | [装配体与结构文档清单](mechanical/) | 交付文件由机械组归档，仓库仅收录索引 |
 | 电控 | [E1–E6 题目索引](firmware/) · [E2 串口通信](firmware/midterm/task02/) · [E3 角度控制](firmware/midterm/task03/) | [E2 工程说明](firmware/midterm/task02/README.md) · [E3 文档](firmware/midterm/task03/docs/) |
 | 算法视觉 | [V1–V4 题目索引](vision/) · [ROS 2 工程](ros2_ws/src/robomini_vision/) | [视觉技术说明](vision/docs/vision-midterm.md) |
-| 展示与复核 | [录像与记录核验工具](tools/evidence-review/) | [核验材料说明](tools/evidence-review/README.md) |
+| 展示与复核 | [录像与记录核验工具](vision/evidence-review/) | [核验材料说明](vision/evidence-review/README.md) |
 
 题号前的 E 代表电控，V 代表算法视觉。索引反映仓库已有材料，实际完成情况以逐题演示和评审为准。
 
@@ -25,6 +25,6 @@
 | --- | --- |
 | [firmware/midterm](https://github.com/happppppy-666/robomini-team-spirit/tree/firmware/midterm) | 电控工程按题号放在 `firmware/midterm/taskXX/`，详细说明随题存放 |
 | [vision/midterm](https://github.com/happppppy-666/robomini-team-spirit/tree/vision/midterm) | 组内文档放在 `vision/docs/`，保留 `ros2_ws/` 与 `scripts/` 的工程路径 |
-| [submission/evidence-review](https://github.com/happppppy-666/robomini-team-spirit/tree/submission/evidence-review) | 工具与说明一同放在 `tools/evidence-review/` |
+| [submission/evidence-review](https://github.com/happppppy-666/robomini-team-spirit/tree/submission/evidence-review) | 工具与说明一同放在 `vision/evidence-review/` |
 
 组员在对应分支更新代码和文档，先由组内核对，再通过 Pull Request 合入 `main`。同一份技术说明只维护一处，首页通过相对链接指向当前版本。新提交请保留可读源码，避免提交本地缓存、编译产物和录制视频。
