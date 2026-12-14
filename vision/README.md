@@ -1,6 +1,6 @@
 # 视觉组 · 算法中期考核
 
-[技术说明与历史记录](docs/vision-midterm.md) · [ROS 2 工程](../ros2_ws/src/robomini_vision/) · [测试文件](test_core.py)
+[技术说明与历史记录](docs/vision-midterm.md) · [ROS 2 工程](../ros2_ws/src/robomini_vision/) · [测试文件](test_core.py) · [展示与核验](evidence-review/)
 
 | 题号 | 考核项 | 分值 | 提交时单独核对 |
 | --- | --- | ---: | --- |
@@ -14,3 +14,5 @@
 ## 目录约定
 
 在 `vision/midterm` 分支维护本页和 [组内文档](docs/)。保留仓库根目录下的 `ros2_ws/` 和 `scripts/`，使现有工程相对路径保持一致。
+
+录像与核验工具放在 `vision/evidence-review/`。使用[工具说明](evidence-review/README.md)中的命令前，请先从仓库根目录进入该目录。证据文件的相对路径以该目录为起点。
